@@ -1,18 +1,409 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="Raul Jimenez's personal portfolio" />
-    <link rel="apple-touch-icon" href="/logo192.png" />
-    <link rel="manifest" href="/manifest.json" />
-    <title>Raul Jimenez - Portfolio</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raul Jimenez — Lead Software Engineer</title>
+  <meta
+    name="description"
+    content="Raul Jimenez — Lead Software Engineer in Dallas, TX building high-throughput AWS microservices, security-first CI/CD pipelines, agentic developer workflows, and independent software."
+  />
+  <meta property="og:title" content="Raul Jimenez — Lead Software Engineer" />
+  <meta
+    property="og:description"
+    content="Lead Software Engineer at State Farm in Dallas, TX. Distributed systems, AWS cloud architecture, and open-source projects."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rauljimenez.dev/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("raul-monograph-theme");
+        var prefersDark =
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (prefersDark ? "dark" : "light")
+        );
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div>
+      <!-- Header -->
+      <header class="site-header">
+        <div class="identity">
+          <h1 class="site-title">
+            <a href="./" data-goto="overview">Raul Jimenez</a>
+          </h1>
+          <span class="site-location">/ Dallas</span>
+        </div>
+
+        <div class="header-controls">
+          <nav class="nav-tabs" role="tablist" aria-label="Portfolio sections">
+            <button
+              type="button"
+              class="nav-tab"
+              role="tab"
+              id="tab-overview"
+              aria-controls="panel-overview"
+              aria-selected="true"
+              data-view="overview"
+            >
+              Overview
+            </button>
+            <button
+              type="button"
+              class="nav-tab"
+              role="tab"
+              id="tab-experience"
+              aria-controls="panel-experience"
+              aria-selected="false"
+              data-view="experience"
+            >
+              Experience
+            </button>
+            <button
+              type="button"
+              class="nav-tab"
+              role="tab"
+              id="tab-projects"
+              aria-controls="panel-projects"
+              aria-selected="false"
+              data-view="projects"
+            >
+              Projects
+            </button>
+          </nav>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <span>Dark</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- OVERVIEW PANEL -->
+        <section
+          id="panel-overview"
+          class="panel"
+          role="tabpanel"
+          aria-labelledby="tab-overview"
+        >
+          <div class="prose">
+            <p class="lead">
+              Lead Software Engineer at State Farm, guiding a five-engineer team responsible for six core auto-insurance shopping microservices serving 10M+ daily requests at 99.9% uptime.
+            </p>
+            <p>
+              Lately I’ve been focused on two areas: shipping the State Farm + Amazon Prime Advertisement customer data-prefill integration (+20% quote follow-through) and enabling agentic engineering workflows with OpenCode subagents and Snyk MCP (+43% story velocity, 93% fewer CVEs).
+            </p>
+            <p>
+              Previously, I led cloud migrations from on-prem Java systems to AWS Lambda (TypeScript, Terraform) and Kubernetes, served as Security Champion migrating authentication from LDAP to OIDC, and graduated <em>Summa Cum Laude</em> (4.0 GPA) in Computer Science from the University of Texas at Arlington.
+            </p>
+            <p>
+              Outside of work I build small, practical software — including
+              <a
+                href="https://github.com/raujimenez/DateNight"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-link"
+              >DateNight</a>,
+              <a
+                href="https://github.com/raujimenez/EchoSnake"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-link"
+              >EchoSnake</a>, and
+              <a
+                href="https://github.com/raujimenez/editor-pipeline"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-link"
+              >editor-pipeline</a>.
+            </p>
+            <p class="quiet-cue">
+              Read full
+              <button type="button" class="text-action" data-goto="experience">experience</button>
+              or browse
+              <button type="button" class="text-action" data-goto="projects">selected projects</button>.
+            </p>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE PANEL -->
+        <section
+          id="panel-experience"
+          class="panel"
+          role="tabpanel"
+          aria-labelledby="tab-experience"
+          hidden
+        >
+          <div class="section-stack">
+            <article class="role">
+              <div class="role-header">
+                <h2 class="role-title">
+                  Lead Software Engineer · <span class="role-company">State Farm Insurance</span>
+                </h2>
+                <span class="meta-date">May 2025 – Present</span>
+              </div>
+              <ul class="role-points">
+                <li>Lead a team of 5 software engineers providing technical guidance, delegation, and prioritization across 6 critical microservices (99.9% uptime, 10M daily requests).</li>
+                <li>Collaborated with cross-functional leads to deliver customer data prefills for State Farm + Amazon Prime Advertisement, automating quote generation and increasing follow-through rate by 20%.</li>
+                <li>Enabled agentic development by defining OpenCode subagents and evaluating Claude and GPT models, contributing to a 43% increase in story velocity.</li>
+                <li>Built a Snyk MCP integration to automate dependency updates, reducing CVEs by 93%.</li>
+              </ul>
+            </article>
+
+            <article class="role">
+              <div class="role-header">
+                <h2 class="role-title">
+                  Software Engineer II · <span class="role-company">State Farm Insurance</span>
+                </h2>
+                <span class="meta-date">Mar 2022 – May 2025</span>
+              </div>
+              <ul class="role-points">
+                <li>Led 4 developers migrating 5 on-premises services to AWS: rearchitected 2 services to cloud-native TypeScript/JavaScript AWS Lambdas via Terraform (3M daily requests, &lt;0.5s latency) and containerized 3 Java/Spring Boot microservices on Kubernetes.</li>
+                <li>Served as Security Champion: migrated applications from LDAP to OIDC, integrated Snyk static, container, and dependency scans into GitLab CI/CD, and led weekly security demos.</li>
+                <li>Built proactive monitoring, alerting, and observability with Dynatrace and Splunk; onboarded and mentored 2 mid-level engineers and 1 intern.</li>
+              </ul>
+            </article>
+
+            <article class="role">
+              <div class="role-header">
+                <h2 class="role-title">
+                  Software Engineer I · <span class="role-company">State Farm Insurance</span>
+                </h2>
+                <span class="meta-date">Apr 2021 – Mar 2022</span>
+              </div>
+              <ul class="role-points">
+                <li>Cut lost customer leads by 96% by building a scored string-matching algorithm mapping freeform vendor vehicle values to internal schemas.</li>
+                <li>Parallelized GitLab CI/CD jobs across 4 microservices, reducing pipeline runtime by 12% (3m 20s per run), and created Splunk/Grafana dashboards lowering MTTR across 6 services.</li>
+                <li>Earned 2nd place in a company-wide hackathon for a solution reducing false leads for agents.</li>
+              </ul>
+            </article>
+
+            <div class="divider-block">
+              <h3 class="sub-heading">Education</h3>
+              <div>
+                <div class="edu-row">
+                  <span class="edu-school">University of Texas at Arlington</span>
+                  <span class="meta-date">Dec 2020</span>
+                </div>
+                <p class="edu-detail">
+                  B.S. in Computer Science — 4.0/4.0 GPA, <em>Summa Cum Laude</em>, Dean’s List
+                </p>
+              </div>
+            </div>
+
+            <div class="divider-block">
+              <h3 class="sub-heading">Certifications &amp; Stack</h3>
+              <div class="skills-grid">
+                <div>
+                  <span class="skills-label">Certifications:</span>
+                  AWS Cloud Practitioner (2022), AWS Certified Developer – Associate (in progress)
+                </div>
+                <div>
+                  <span class="skills-label">Languages:</span>
+                  Java, TypeScript, JavaScript, Python, SQL, Go (in progress)
+                </div>
+                <div>
+                  <span class="skills-label">Frameworks:</span>
+                  Spring Boot, React, Angular, Express
+                </div>
+                <div>
+                  <span class="skills-label">Cloud &amp; Tooling:</span>
+                  AWS, Lambda, Terraform, Docker, Kubernetes, GitLab CI/CD, Dynatrace, Splunk, Linux/Unix, OpenCode, Cursor, Codex
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS PANEL -->
+        <section
+          id="panel-projects"
+          class="panel"
+          role="tabpanel"
+          aria-labelledby="tab-projects"
+          hidden
+        >
+          <div class="project-list">
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/DateNight"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >DateNight</a>
+                <p class="project-desc">
+                  Native iOS SwiftUI date &amp; AMC movie night planner with auto-scheduling, corridor dining, street-level parking scout, and shared couple food logs.
+                </p>
+              </div>
+              <span class="project-lang">Swift</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/EchoSnake"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >EchoSnake</a>
+                <p class="project-desc">
+                  Classic snake game reimagined with a backtracking mechanic allowing players to rewind to a previous position, built in React.
+                </p>
+              </div>
+              <span class="project-lang">React · JS</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/editor-pipeline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >editor-pipeline</a>
+                <p class="project-desc">
+                  Workflow tool helping multi-client video editors automatically surface highlight clips from Twitch streams.
+                </p>
+              </div>
+              <span class="project-lang">TypeScript</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/clash-royale-draft"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >clash-royale-draft</a>
+                <p class="project-desc">
+                  Web application emulating Clash Royale’s seasonal draft mode, backed by a dedicated
+                  <a
+                    href="https://github.com/raujimenez/CRD-Backend"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >Spring Boot API</a>.
+                </p>
+              </div>
+              <span class="project-lang">JS · Java</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/SpeedType"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >SpeedType</a>
+                <p class="project-desc">
+                  Clean React implementation of TypeRacer for measuring real-time typing speed and accuracy.
+                </p>
+              </div>
+              <span class="project-lang">React · JS</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/Project-3-OS"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >Project-3-OS</a>
+                <p class="project-desc">
+                  Linux kernel modification adding two custom system calls to inspect page-table metadata for a given process.
+                </p>
+              </div>
+              <span class="project-lang">C · Linux</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/work-time-tracker"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >work-time-tracker</a>
+                <p class="project-desc">
+                  Lightweight helper designed to reduce the friction of logging time against JIRA tickets.
+                </p>
+              </div>
+              <span class="project-lang">JavaScript</span>
+            </article>
+
+            <article class="project-item">
+              <div class="project-main">
+                <a
+                  href="https://github.com/raujimenez/Mad-Minutes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-name"
+                >Mad-Minutes</a>
+                <p class="project-desc">
+                  Web-based multiplayer arithmetic speed game.
+                </p>
+              </div>
+              <span class="project-lang">JavaScript</span>
+            </article>
+          </div>
+
+          <p class="projects-more">
+            Browse all repositories on
+            <a
+              href="https://github.com/raujimenez?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+            >GitHub ↗</a>
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="mailto:raujimenez@outlook.com" class="inline-link">Email</a>
+        <button type="button" id="copy-email" class="text-action" aria-label="Copy email address">
+          Copy email
+        </button>
+        <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite" hidden></span>
+        <a
+          href="https://github.com/raujimenez"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-link"
+        >GitHub</a>
+        <a
+          href="https://www.linkedin.com/in/raujimenez/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-link"
+        >LinkedIn</a>
+      </div>
+      <span class="footer-meta">AWS Certified · Dallas, TX</span>
+    </footer>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
 </html>

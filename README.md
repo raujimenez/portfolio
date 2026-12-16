@@ -1,27 +1,20 @@
-# portfolio
+# rauljimenez.dev — Quiet Monograph Portfolio
 
-Raul Jimenez's personal portfolio of projects and a short bio.
+Minimal personal portfolio for **Raul Jimenez** built with semantic HTML, CSS custom properties, and lightweight vanilla JavaScript—zero build step, instant load, and native Light/Dark theming.
 
-Live site: not yet published (no deployment URL is configured for this repo; add it here once the site is deployed).
+## Features
+- **Above-the-fold calm**: Concise Overview landing view with instant switching to **Experience** and **Projects** (`#experience`, `#projects` hash-linkable).
+- **Adaptive Light & Dark mode**: Respects `prefers-color-scheme`, persists user selection in `localStorage`, and initializes before first paint to prevent theme flash.
+- **Accessible & keyboard-friendly**: ARIA `tablist`/`tabpanel` semantics, arrow-key tab navigation, `prefers-reduced-motion` support, and a clean print stylesheet (`Cmd+P` prints all sections).
 
-## Status
+## Local Preview
 
-The app is currently a scaffold: `src/App.tsx` renders an empty page and the content has not been built yet.
-
-## Stack
-
-- [React 18](https://react.dev/) + TypeScript
-- [Vite](https://vite.dev/) for dev server and builds
-
-## Development
-
-Requires Node.js 20.19+ (or 22.12+).
-
-```sh
-npm install
-npm run dev        # dev server at http://localhost:3000
-npm run typecheck  # tsc --noEmit
-npm test           # run unit tests
-npm run build      # type-check, then production build into build/
-npm run preview    # serve the production build locally
+```bash
+python3 -m http.server 8000
 ```
+
+Then open `http://localhost:8000`.
+
+## Deployment
+
+Since this site is pure static files (`index.html`, `styles.css`, `app.js`, `favicon.svg`), deploy directly to **GitHub Pages**, **Cloudflare Pages**, **Vercel**, or **Netlify** with no build command required.
