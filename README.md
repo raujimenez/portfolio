@@ -21,6 +21,7 @@ Requires Node.js 20.19+ (or 22.12+).
 npm install
 npm run dev        # dev server at http://localhost:3000
 npm run typecheck  # tsc --noEmit
+npm test           # run unit tests
 npm run build      # type-check, then production build into build/
 npm run preview    # serve the production build locally
 ```
